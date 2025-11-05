@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmFabricaSintepart));
             lblUsuario = new Label();
             lblModulo = new Label();
             lblContrasenia = new Label();
@@ -41,62 +42,66 @@
             // lblUsuario
             // 
             lblUsuario.AutoSize = true;
-            lblUsuario.Location = new Point(57, 58);
+            lblUsuario.Location = new Point(50, 44);
             lblUsuario.Name = "lblUsuario";
-            lblUsuario.Size = new Size(59, 20);
+            lblUsuario.Size = new Size(47, 15);
             lblUsuario.TabIndex = 0;
             lblUsuario.Text = "Usuario";
             // 
             // lblModulo
             // 
             lblModulo.AutoSize = true;
-            lblModulo.Location = new Point(57, 174);
+            lblModulo.Location = new Point(50, 130);
             lblModulo.Name = "lblModulo";
-            lblModulo.Size = new Size(61, 20);
+            lblModulo.Size = new Size(49, 15);
             lblModulo.TabIndex = 1;
             lblModulo.Text = "Módulo";
             // 
             // lblContrasenia
             // 
             lblContrasenia.AutoSize = true;
-            lblContrasenia.Location = new Point(57, 113);
+            lblContrasenia.Location = new Point(50, 85);
             lblContrasenia.Name = "lblContrasenia";
-            lblContrasenia.Size = new Size(83, 20);
+            lblContrasenia.Size = new Size(67, 15);
             lblContrasenia.TabIndex = 2;
             lblContrasenia.Text = "Contraseña";
             // 
             // txtUsuario
             // 
             txtUsuario.ForeColor = Color.Blue;
-            txtUsuario.Location = new Point(172, 55);
+            txtUsuario.Location = new Point(150, 41);
+            txtUsuario.Margin = new Padding(3, 2, 3, 2);
             txtUsuario.MaxLength = 10;
             txtUsuario.Name = "txtUsuario";
-            txtUsuario.Size = new Size(170, 27);
+            txtUsuario.Size = new Size(149, 23);
             txtUsuario.TabIndex = 3;
             // 
             // txtContrasenia
             // 
-            txtContrasenia.Location = new Point(172, 113);
+            txtContrasenia.Location = new Point(150, 85);
+            txtContrasenia.Margin = new Padding(3, 2, 3, 2);
             txtContrasenia.MaxLength = 10;
             txtContrasenia.Name = "txtContrasenia";
             txtContrasenia.PasswordChar = '#';
-            txtContrasenia.Size = new Size(170, 27);
+            txtContrasenia.Size = new Size(149, 23);
             txtContrasenia.TabIndex = 4;
             // 
             // cboModulo
             // 
             cboModulo.FormattingEnabled = true;
             cboModulo.Items.AddRange(new object[] { "ADM -> Administración", "SIST -> Sistemas ", "COM -> Compras", "VTA -> Ventas " });
-            cboModulo.Location = new Point(172, 166);
+            cboModulo.Location = new Point(150, 124);
+            cboModulo.Margin = new Padding(3, 2, 3, 2);
             cboModulo.Name = "cboModulo";
-            cboModulo.Size = new Size(170, 28);
+            cboModulo.Size = new Size(149, 23);
             cboModulo.TabIndex = 5;
             // 
             // btnAceptar
             // 
-            btnAceptar.Location = new Point(413, 54);
+            btnAceptar.Location = new Point(361, 40);
+            btnAceptar.Margin = new Padding(3, 2, 3, 2);
             btnAceptar.Name = "btnAceptar";
-            btnAceptar.Size = new Size(121, 29);
+            btnAceptar.Size = new Size(106, 22);
             btnAceptar.TabIndex = 6;
             btnAceptar.Text = "Aceptar";
             btnAceptar.UseVisualStyleBackColor = true;
@@ -104,18 +109,19 @@
             // 
             // btnCancelar
             // 
-            btnCancelar.Location = new Point(413, 113);
+            btnCancelar.Location = new Point(361, 85);
+            btnCancelar.Margin = new Padding(3, 2, 3, 2);
             btnCancelar.Name = "btnCancelar";
-            btnCancelar.Size = new Size(121, 29);
+            btnCancelar.Size = new Size(106, 22);
             btnCancelar.TabIndex = 7;
             btnCancelar.Text = "Cancelar";
             btnCancelar.UseVisualStyleBackColor = true;
             // 
             // frmFabricaSintepart
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(590, 266);
+            ClientSize = new Size(516, 200);
             Controls.Add(btnCancelar);
             Controls.Add(btnAceptar);
             Controls.Add(cboModulo);
@@ -124,7 +130,12 @@
             Controls.Add(lblContrasenia);
             Controls.Add(lblModulo);
             Controls.Add(lblUsuario);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            Icon = (Icon)resources.GetObject("$this.Icon");
+            Margin = new Padding(3, 2, 3, 2);
+            MaximizeBox = false;
             Name = "frmFabricaSintepart";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Login";
             ResumeLayout(false);
             PerformLayout();
